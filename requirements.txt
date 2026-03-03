@@ -1,0 +1,10 @@
+streamlit
+streamlit-folium
+folium
+pandas
+geopandas
+shapely
+openpyxl
+pyarrow
+fiona
+pyproj
